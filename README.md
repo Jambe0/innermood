@@ -52,7 +52,7 @@ Tujuan pengembangan aplikasi InnerMood adalah:
 
 ---
 
-## Latar Belakang Singkat
+## Latar Belakang
 Kesadaran terhadap kesehatan mental, khususnya pada kalangan pekerja dan mahasiswa, masih sering diabaikan. Tekanan aktivitas harian dapat memengaruhi kondisi emosional dan produktivitas seseorang.  
 InnerMood dikembangkan sebagai solusi digital sederhana untuk membantu pengguna menyadari dan merefleksikan kondisi emosionalnya secara mandiri.
 
